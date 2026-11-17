@@ -36,7 +36,7 @@ Download `Panoptic-Setup.exe` from the latest release and place it on your depot
 
 On any depot staff computer you want alerts on:
 
-1. Download `Argus-Setup.exe` from the latest release and run it. No administrator rights are needed.
+1. On the staff PC, open the dashboard (`http://<server>:5157`), go to **Settings**, choose **Download Argus** and run it. (Or download `Argus-Setup.exe` from the latest release.) No administrator rights are needed.
 2. Finish the wizard. Argus finds the server on your network by itself, so there is nothing to type, and starts with Windows. It sits in the system tray.
 
 If your network keeps devices apart (separate VLANs or Wi-Fi isolation), Argus cannot find the server and asks for its name or IP instead, for example `192.168.0.20`.
